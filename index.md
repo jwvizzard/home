@@ -1,6 +1,6 @@
 ## James W. Vizzard
-### PhD Student in Political Science
+### PhD Candidate in International Relations & American Politics
 ### Schar School of Policy and Government at George Mason University
 
 ##### e-mail: <jvizzard@gmu.edu>
-##### Twitter: <https://twitter.com/JWVizzard>
+##### Bluesky: <@jwvizzard.bsky.social>
