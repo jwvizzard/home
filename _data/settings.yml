@@ -1,8 +1,10 @@
 menu:
 - {name: 'cv', url: '/cv'}
 - {name: 'publications', url: '/publications'}
+- {name: 'projects', url: '/projects'}
 - {name: 'about', url: '/contact'}
 
 social:
 - {icon: 'github', link: 'https://github.com/jwvizzard'}
 - {icon: 'bluesky', link: 'https://bsky.app/profile/jwvizzard.bsky.social'}
+- {icon: 'linkedin', link: 'https://www.linkedin.com/in/jameswvizzard'}
