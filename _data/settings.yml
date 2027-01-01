@@ -2,7 +2,7 @@ menu:
 - {name: 'cv', url: '/cv'}
 - {name: 'publications', url: '/publications'}
 - {name: 'projects', url: '/projects'}
-- {name: 'blog', url: '/blog'
+- {name: 'blog', url: '/_blog'
 - {name: 'about', url: '/contact'}
 
 social:
